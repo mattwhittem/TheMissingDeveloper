@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Balcony – The Case of the Vanishing Code</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <!-- Balcony scene: quiet, eerie, atmospheric -->
+  <div class="container">
+    <header>
+      <h1>The Apartment Balcony</h1>
+      <p class="author">Scene · By Matt Whittemore</p>
+    </header>
+
+    <section>
+      <p>You slide open the balcony door. The rain has slowed to a mist.</p>
+      <p>
+        Behind you, through the glass, the terminal glows green. Its light pulses faintly,
+        casting shadows across the apartment floor.
+      </p>
+      <figure>
+        <img
+          src="../media/balcony-scene.png"
+          alt="a foggy window showing the terminal inside the apartement"
+          class="scene-image"
+        >
+        <figcaption>The view from the balcony</figcaption>
+      </figure>
+    </section>
+
+    <section>
+      <h2>Clues & Inventory</h2>
+      <table>
+        <caption><strong>Clues & Inventory</strong></caption>
+        <thead>
+          <tr>
+            <th scope="col">Clue</th>
+            <th scope="col">Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Sticky Note</td>
+            <td>Found</td>
+          </tr>
+          <tr>
+            <td>Balcony Clue</td>
+            <td>Remote terminal glow; timestamp match</td>
+          </tr>
+          <tr>
+            <td>Log File</td>
+            <td>Unknown</td>
+          </tr>
+          <tr>
+            <td>Key File</td>
+            <td>Unknown</td>
+          </tr>
+          <tr>
+            <td>USB Drive</td>
+            <td>Unknown</td>
+          </tr>
+          <tr>
+            <td>Café Rumors</td>
+            <td>Unknown</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <label for="scene-select">Choose your next move from this menu:</label>
+    <select id="scene-select" onchange="location = this.value;">
+      <option value="">-- Select a scene --</option>
+      <option value="apartment.html">Search the apartment</option>
+      <option value="cafe.html">Go to the café</option>
+      <option value="terminal.html">sit down at the terminal</option>
+    </select>
+
+    <footer class="small-foot">
+      <a href="../index.html">Restart</a> · <a href="../about.html">About IF</a>
+      <p>&copy; 2025 Matt Whittemore · All rights reserved</p>
+    </footer>
+  </div>
+</body>
+</html>

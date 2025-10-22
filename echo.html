@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Vault Echo - Vanishing Code</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h2>/vault/echo</h2>
+      <p class="author">Scene 7 · By Matt Whittemore</p>
+    </header>
+
+    <section>
+      <figure class="scene-image">
+        <img
+          src="https://cdn.pixabay.com/photo/2017/05/03/22/08/book-2282303_1280.png"
+          alt="Open book with handwritten notes"
+        />
+        <figcaption>/vault/echo file opening</figcaption>
+      </figure>
+
+      <p>
+        You open <strong>echo.txt</strong> — but instead of a message, it’s a structured audit log.
+        The entries are fragmented, but patterns emerge:
+      </p>
+
+      <h3>Audit Log Summary</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Timestamp</th>
+            <th>User</th>
+            <th>Action</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>18:00</td>
+            <td>session_01</td>
+            <td>Key Access</td>
+            <td>Success</td>
+          </tr>
+          <tr>
+            <td>19:03</td>
+            <td>ec2-user</td>
+            <td>Vault Query</td>
+            <td>Corrupted</td>
+          </tr>
+          <tr>
+            <td>22:11</td>
+            <td>unknown</td>
+            <td>Stream Terminated</td>
+            <td>Forced</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p>Below the log, a nested list outlines possible interpretations:</p>
+
+      <ul>
+        <li>Access Trail
+          <ul>
+            <li>Key was used successfully</li>
+            <li>Vault query returned corrupted data</li>
+            <li>Session forcibly closed</li>
+          </ul>
+        </li>
+        <li>Implications
+          <ul>
+            <li>Someone tampered with the vault</li>
+            <li>The developer may have been intercepted</li>
+            <li>Final script <code>final.sh</code> remains unexecuted</li>
+          </ul>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h3>What do you do?</h3>
+      <nav class="choices">
+        <ul>
+          <li><a href="protect.html" target="_blank" rel="noopener">Protect the code</a></li>
+          <li><a href="erase.html" target="_blank" rel="noopener">Erase everything</a></li>
+          <li><a href="vault.html">↩ Return to the vault</a></li>
+        </ul>
+      </nav>
+    </section>
+
+    <section>
+      <h3>Clue Found</h3>
+      <p><strong>echo.txt:</strong> Not a message — a log. The truth is buried in the data.</p>
+    </section>
+
+    <footer class="small-foot">
+      <a href="../index.html">Restart</a> · <a href="../about.html">About IF</a>
+    </footer>
+  </div>
+</body>
+</html>

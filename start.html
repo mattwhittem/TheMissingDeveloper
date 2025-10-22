@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Start - The Case of the Vanishing Code</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <div class="container start-page">
+    <header class="start-header">
+      <h2>The Alley Outside the Dev's Apartment</h2>
+      <p class="lead">
+        Rain slicks the pavement. A single streetlamp buzzes overhead.
+      </p>
+    </header>
+
+    <main>
+      <section class="scene">
+        <div class="scene-text">
+          <p>
+            You notice a sticky note with <strong>TODO: secure key</strong> scribbled on it and a faint trail of footprints
+            heading down the alley towards a trashcan.
+          </p>
+        </div>
+
+        <figure>
+          <img src="../media/outside-apartment.png" alt="Person in dark alley outside of the apartment" class="scene-image">
+          <figcaption>The alley outside the apartment</figcaption>
+        </figure>
+
+        <section>
+          <h3>Choose your next move</h3>
+          <dl>
+            <dt><strong>Search the apartment</strong></dt>
+            <dd>
+              The door is left open. Through the crack of the door you can see 3 things that stand out:
+              <ul>
+                <li><a href="apartment.html">Enter the apartment</a></li>
+                <li><a href="notes.html">Handwritten notes</a></li>
+                <li><a href="terminal.html">The glowing terminal</a></li>
+                <li><a href="balcony.html">The rain-slick balcony</a></li>
+              </ul>
+            </dd>
+
+            <dt><strong>Go to the nearby café</strong></dt>
+            <dd>
+              you hear chatter by people walking by, they head into the cafe near by.
+              <br>
+              <a href="cafe.html">
+                <img src="../media/cafe-icon.png" alt="Go to café" class="choice-image">
+              </a>
+            </dd>
+
+            <dt><strong>Follow the footprints</strong></dt>
+            <dd>
+              They lead deeper into the alley, toward a flickering streetlamp.
+              <ol type="A">
+                <li><a href="alley-follow.html">Investigate the trashcan</a></li>
+              </ol>
+            </dd>
+          </dl>
+
+          <div id="clues" class="clues" hidden>
+            <h3>Clues & Inventory</h3>
+            <ul>
+              <li><strong>Sticky Note</strong> — Found</li>
+              <li>USB Drive — Unknown</li>
+              <li>Streetlamp flicker — possible CCTV glitch</li>
+            </ul>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <footer class="small-foot">
+      <a href="../index.html">Back</a> · <a href="../about.html">About IF</a>
+    </footer>
+  </div>
+
+</body>
+</html>
